@@ -1,27 +1,30 @@
 # Decisions
 
-## Part A — Decisions awaiting the owner
+## Part A — Decisions for the owner
 
-Each has a recommendation. Status: **open** until the owner answers.
+On 4 December 2026 the owner answered D-6 and D-9 and asked for Phase 2 to go
+ahead. The other recommendations are recorded as **accepted** on that basis.
+Any of them can be reopened.
 
-| # | Decision | Recommendation | Why |
+| # | Decision | Status | Outcome |
 | --- | --- | --- | --- |
-| D-1 | **Home and identity.** Is `Karnishh777/Panalo_World` the new product's repository, and is "The Marvelous Panalo World" a separate product from Panalo Students (own name, design, accounts)? | Yes to both | The brief asks for isolation; the repository is empty and ready |
-| D-2 | **Accounts.** Separate Supabase project and user base, or share Panalo's accounts? | Separate | No coupling to Chat's encryption and 42 SQL phases; clean RLS; clean legal notices. A later opt-in import is possible |
-| D-3 | **Hosted environments and cost.** Supabase: the Free plan's two project slots are used (Panalo, `anon-pilot`). Options: (a) Supabase Pro for Panalo World; (b) free up a slot; (c) a separate free organisation if the account's limit allows. Cloudflare: Workers Paid once hosted (Free's 10 ms CPU limit). | Stay local (no cost) through Phase 11; decide at the first preview. For production: Pro (backups, no pausing) + Workers Paid | Free tiers pause and keep no backups — not acceptable for real users' records |
-| D-4 | **World concept**: diorama world (Home + Quarters), room only, or globe | Diorama world | Only one that shows many disciplines as themselves; keeps the room as Home; the shoebox on Today is the same object (`WORLD_SPEC.md` §2) |
-| D-5 | **Flat-lay.** (a) Modes follow light/dark (Desk = light, Squared away = dark)? (b) Flat-lay lives in Panalo World only, and the Students Flat-lay kickoff stays paused? | (a) Yes. (b) Yes | One implementation of the idea; the light/dark switch becomes the desk tidying itself |
-| D-6 | **Second discipline** after Academics (General covers all others at a basic level) | Sport (training, drills, records, recovery) | The brief's own examples lean on football; it exercises records and recovery, which academics doesn't |
-| D-7 | **Academic content.** Reuse Panalo Students' original Cambridge question bank as the first content pack? | Yes, Cambridge first (IGCSE, AS & A Level), as packs with recorded licence; ICSE/CBSE later in the same order as Students | Original, checked content exists; rewriting it wastes months |
-| D-8 | **Age and sign-in.** 13+ with guardian consent for 13–17 (Panalo Students' design), or launch 18+ first? Google sign-in or email only? | 13+ with guardian consent; email + magic link at first, Google later | The audience is 13–18; the consent design exists; fewer providers, less data |
-| D-9 | **AI provider and data.** Anthropic as the first provider behind an adapter; pseudonymous minimal context; AI on by default with a switch; per-user daily caps and a monthly budget you set | As stated | Typed outputs and tool use suit propose-only flows; the adapter avoids lock-in |
-| D-10 | **Error monitoring.** A third-party service (e.g. Sentry) with PII scrubbing, or first-party logs only at launch? | First-party logs at launch; add a service after the privacy review | Fewer processors of minors' data |
-| D-11 | **Change control defaults** (A auto / B suggest / C confirm, `PRODUCT_SPEC.md` §5.4) | As stated | Small automatic help, nothing consequential without a yes |
-| D-12 | **Roadmap adjustments** (Phase 2 spikes, golden path from Phase 6, engine core in Phase 3) | Accept | Earlier proof, less late integration risk |
+| D-1 | **Home and identity.** `Karnishh777/Panalo_World` is the new product's repository; The Marvelous Panalo World is a separate product from Panalo Students (own name, design, accounts) | Accepted, 4 Dec | Yes to both |
+| D-2 | **Accounts.** Separate Supabase project and user base, or share Panalo's | Accepted, 4 Dec | Separate. A later opt-in import is possible |
+| D-3 | **Hosted environments and cost** | Accepted for now, 4 Dec | Stay local (no cost) through Phase 11. The paid choice (Supabase Pro + Workers Paid for production) is made at the first preview, with the owner |
+| D-4 | **World concept** | Accepted, 4 Dec | Diorama world: Home + Quarters (`WORLD_SPEC.md` §2) |
+| D-5 | **Flat-lay modes** | Accepted, 4 Dec | Desk = light, Squared away = dark; the Flat-lay lives in Panalo World only |
+| D-6 | **Disciplines beyond Academics** | **Answered, 4 Dec: changed** | **The person can choose any interest of their own.** No single "second discipline" is built first. The General module becomes strong and configurable: the person names the interest, its kinds of session, its own list of skills or pieces, its own measures and records. Dedicated modules (Sport, Music, Programming) come later, where people's use shows the need |
+| D-7 | **Academic content** | Accepted, 4 Dec | Reuse Panalo Students' original Cambridge bank as the first content pack, with its licence recorded; ICSE/CBSE later, in Students' order |
+| D-8 | **Age and sign-in** | Accepted, 4 Dec | 13+ with guardian consent for 13–17; email + magic link first, Google later |
+| D-9 | **AI provider and data** | **Deferred, 4 Dec, for budget** | Decided later. Until then the product is built to work fully with AI off (ADR 008); the plan's intelligence is deterministic rules (shown working in the Phase 2 Today prototype). The provider adapter stays in the design so the choice stays open |
+| D-10 | **Error monitoring** | Accepted, 4 Dec | First-party logs at launch; a service only after the privacy review |
+| D-11 | **Change control defaults** | Accepted, 4 Dec | A applied with undo / B suggested / C the person's call (`PRODUCT_SPEC.md` §5.4) |
+| D-12 | **Roadmap adjustments** | Accepted, 4 Dec | Phase 2 spikes, golden path from Phase 6, engine core in Phase 3 |
+| D-13 | **Creative direction** (Phase 2): A · Maquette, B · Painted, C · Lamplight, or a mix | **Open** | Recommended: **A as the base, C as its dark mode** (Squared away), B kept as the warmer fallback. Trade-offs in `design/phase-2/README.md` |
 
 ## Part B — Architecture decision records
 
-Status **proposed** until Phase 1 is approved; then **accepted**.
+Status: **accepted** on 4 December 2026, with Phase 1.
 
 | ADR | Decision | Reason | Revisit if |
 | --- | --- | --- | --- |

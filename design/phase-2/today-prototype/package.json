@@ -1,0 +1,14 @@
+{
+  "name": "panalo-world-today-prototype",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Phase 2 Today prototype: the Flat-lay on a deterministic plan-repair engine. Example data only. Prototype, not production.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

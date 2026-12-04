@@ -1,0 +1,17 @@
+{
+  "name": "panalo-world-spike",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Phase 2 World spike: a procedural diorama on three.js, measured against WORLD_SPEC budgets. Prototype, not production.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "measure": "node measure.cjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

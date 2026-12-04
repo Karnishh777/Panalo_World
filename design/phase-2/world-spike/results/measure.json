@@ -1,0 +1,236 @@
+[
+  {
+    "profile": "desktop-auto",
+    "label": "Desktop 1440×900, DPR 1, no throttle, tier auto",
+    "preset": "maquette",
+    "tier": "still",
+    "downgrades": [
+      {
+        "from": "high",
+        "avgMs": 141.7
+      },
+      {
+        "from": "medium",
+        "avgMs": 110.8
+      },
+      {
+        "from": "low",
+        "avgMs": 83.3
+      }
+    ],
+    "firstFrameMs": 227,
+    "frames": 0,
+    "frameMsAvg": null,
+    "frameMsP95": null,
+    "fps": null,
+    "drawCalls": 32,
+    "triangles": 15506,
+    "geometries": 32,
+    "textures": 1,
+    "estGpuMB": 40.2,
+    "drawingBuffer": "1440x900",
+    "domContentLoaded": 129,
+    "errors": []
+  },
+  {
+    "profile": "desktop-auto",
+    "label": "Desktop 1440×900, DPR 1, no throttle, tier auto",
+    "preset": "painted",
+    "tier": "still",
+    "downgrades": [
+      {
+        "from": "high",
+        "avgMs": 124.2
+      },
+      {
+        "from": "medium",
+        "avgMs": 105.8
+      },
+      {
+        "from": "low",
+        "avgMs": 78.3
+      }
+    ],
+    "firstFrameMs": 225,
+    "frames": 0,
+    "frameMsAvg": null,
+    "frameMsP95": null,
+    "fps": null,
+    "drawCalls": 36,
+    "triangles": 15506,
+    "geometries": 36,
+    "textures": 1,
+    "estGpuMB": 40.2,
+    "drawingBuffer": "1440x900",
+    "domContentLoaded": 160,
+    "errors": []
+  },
+  {
+    "profile": "desktop-auto",
+    "label": "Desktop 1440×900, DPR 1, no throttle, tier auto",
+    "preset": "lamplight",
+    "tier": "still",
+    "downgrades": [
+      {
+        "from": "high",
+        "avgMs": 152.5
+      },
+      {
+        "from": "medium",
+        "avgMs": 111.7
+      },
+      {
+        "from": "low",
+        "avgMs": 85
+      }
+    ],
+    "firstFrameMs": 265,
+    "frames": 0,
+    "frameMsAvg": null,
+    "frameMsP95": null,
+    "fps": null,
+    "drawCalls": 33,
+    "triangles": 15506,
+    "geometries": 33,
+    "textures": 2,
+    "estGpuMB": 40.2,
+    "drawingBuffer": "1440x900",
+    "domContentLoaded": 137,
+    "errors": []
+  },
+  {
+    "profile": "phone-auto",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier auto",
+    "preset": "maquette",
+    "tier": "low",
+    "downgrades": [
+      {
+        "from": "medium",
+        "avgMs": 65.8
+      }
+    ],
+    "firstFrameMs": 404,
+    "frames": 300,
+    "frameMsAvg": 17.1,
+    "frameMsP95": 16.8,
+    "fps": 58.4,
+    "drawCalls": 32,
+    "triangles": 15506,
+    "geometries": 32,
+    "textures": 1,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 321,
+    "errors": []
+  },
+  {
+    "profile": "phone-auto",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier auto",
+    "preset": "painted",
+    "tier": "low",
+    "downgrades": [
+      {
+        "from": "medium",
+        "avgMs": 74.2
+      }
+    ],
+    "firstFrameMs": 453,
+    "frames": 300,
+    "frameMsAvg": 18.4,
+    "frameMsP95": 33.3,
+    "fps": 54.4,
+    "drawCalls": 36,
+    "triangles": 15506,
+    "geometries": 36,
+    "textures": 1,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 379,
+    "errors": []
+  },
+  {
+    "profile": "phone-auto",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier auto",
+    "preset": "lamplight",
+    "tier": "low",
+    "downgrades": [
+      {
+        "from": "medium",
+        "avgMs": 80.8
+      }
+    ],
+    "firstFrameMs": 461,
+    "frames": 300,
+    "frameMsAvg": 18.2,
+    "frameMsP95": 33.3,
+    "fps": 55,
+    "drawCalls": 33,
+    "triangles": 15506,
+    "geometries": 33,
+    "textures": 2,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 351,
+    "errors": []
+  },
+  {
+    "profile": "phone-low",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier low",
+    "preset": "maquette",
+    "tier": "low",
+    "downgrades": [],
+    "firstFrameMs": 371,
+    "frames": 300,
+    "frameMsAvg": 17.2,
+    "frameMsP95": 16.8,
+    "fps": 58.3,
+    "drawCalls": 32,
+    "triangles": 15506,
+    "geometries": 32,
+    "textures": 1,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 316,
+    "errors": []
+  },
+  {
+    "profile": "phone-low",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier low",
+    "preset": "painted",
+    "tier": "low",
+    "downgrades": [],
+    "firstFrameMs": 485,
+    "frames": 300,
+    "frameMsAvg": 17,
+    "frameMsP95": 16.8,
+    "fps": 58.8,
+    "drawCalls": 36,
+    "triangles": 15506,
+    "geometries": 36,
+    "textures": 1,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 440,
+    "errors": []
+  },
+  {
+    "profile": "phone-low",
+    "label": "Phone 390×844, DPR 2, CPU ÷4, tier low",
+    "preset": "lamplight",
+    "tier": "low",
+    "downgrades": [],
+    "firstFrameMs": 497,
+    "frames": 300,
+    "frameMsAvg": 17.1,
+    "frameMsP95": 16.8,
+    "fps": 58.6,
+    "drawCalls": 33,
+    "triangles": 15506,
+    "geometries": 33,
+    "textures": 2,
+    "estGpuMB": 10.7,
+    "drawingBuffer": "390x844",
+    "domContentLoaded": 400,
+    "errors": []
+  }
+]

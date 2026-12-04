@@ -266,8 +266,8 @@ archetype and its variants. Missed and saved lists are first-class entries.
 | Module | Depth in the first release |
 | --- | --- |
 | **Academics** (deep) | Subjects from content packs; topic canon; question practice with instant explanations; diagnostic check, learn, practice, review (memory model), timed paper; mastery and memory per archetype; weak-archetype tracking; exam-date awareness; history and analysis |
-| **General** (any discipline) | Timer, notes, self-rated quality, optional numeric metrics with personal bests, milestones, evidence. Every discipline works on day one at this level. |
-| Second wave (one first — `DECISIONS.md` D-6) | **Sport**: training, drills, records, recovery days. **Music/Singing**: technique, repertoire (pieces with readiness), rehearsal, recordings. **Programming**: concepts canon, problems, project milestones. |
+| **General** (any interest the person chooses — `DECISIONS.md` D-6) | The person names the interest and shapes it: their own kinds of session (e.g. training, match, rehearsal), their own list of skills, pieces or drills to track, their own measures with personal bests, milestones, records and evidence. Timer, notes and self-rated quality throughout. Every interest works on day one at this level, and the plan, Today, Practice and World treat it as fully as Academics. |
+| Later, where use shows the need | Dedicated modules built on what people make with General: **Sport** (drills, recovery days), **Music/Singing** (repertoire readiness, recordings), **Programming** (concepts, problems, projects). |
 
 ## 7. Settings
 

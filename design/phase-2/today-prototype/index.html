@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panalo World · Today prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Doto:wght@500..900&family=Newsreader:ital,opsz,wght@1,6..72,400..500&display=swap">
+<style>
+/* VOICE    calm, exact: a working prototype of one screen, not a pitch
+   IDEA     the Flat-lay: a real desk with a planner, a timer, a receipt and a shoebox world
+   PICTURE  the Today desk itself, live, driven by the plan engine
+   COLOUR   direction A (white card, black ink, one orange) or C at night (Squared away)
+   TYPE     Archivo expanded titles, Geist text, Geist Mono labels, Newsreader italic notes
+   LAYOUT   prototype controls in a plain grey band (above, or beside on very wide screens); the product at 1440, 834 or 390 */
+:root{color-scheme:light dark;--chrome:light-dark(#E6E4DE,#1A1A1D);--chrome-ink:light-dark(#1B1B1B,#E9E7E2);--chrome-muted:light-dark(#55544F,#A3A29C);--chrome-card:light-dark(#F7F6F2,#222226);--chrome-line:light-dark(#C9C6BD,#3A3A42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--chrome);color:var(--chrome-ink);font:15px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.45}
+:focus-visible{outline:2px solid #FF5A1F;outline-offset:2px}
+[data-mode=squared] :focus-visible,.toast.squared :focus-visible{outline-color:#FFB547}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:10px max(2vw,12px);border-bottom:1px solid var(--chrome-line)}
+.bar h1{margin:0;font-size:15px;font-weight:650}
+.badge{display:inline-block;margin-top:2px;font-size:12.5px;color:var(--chrome-muted)}
+.seg{display:inline-flex;border:1px solid var(--chrome-line);background:var(--chrome-card)}
+.seg button{border:0;background:transparent;color:var(--chrome-ink);min-height:36px;padding:0 12px;font-size:13px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--chrome-ink);color:var(--chrome)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.panel{border-bottom:1px solid var(--chrome-line)}
+.pbody{display:grid;gap:4px 28px}
+@media (min-width:1000px) and (max-width:1699px){.pbody{grid-template-columns:minmax(0,1fr) 300px;align-items:start}}
+@media (min-width:1700px){.layout{grid-template-columns:minmax(0,1fr) 300px}.panel{position:sticky;top:0;max-height:100vh;overflow:auto;border-left:1px solid var(--chrome-line);border-bottom:0;order:2}}
+.stage{overflow-x:auto;padding:14px max(1vw,8px) 90px}
+.frame{margin:0 auto;width:100%}
+.frame[data-w="1440"]{width:1440px}
+.frame[data-w="834"]{width:834px;outline:1px solid var(--chrome-line)}
+.frame[data-w="390"]{width:390px;outline:1px solid var(--chrome-line)}
+.panel{padding:14px 16px 24px;background:var(--chrome)}
+.panel details>summary{cursor:pointer;font-weight:650;font-size:15px;min-height:36px;display:flex;align-items:center}
+.panel p{margin:6px 0;font-size:13px;line-height:1.45;color:var(--chrome-muted)}
+.scn{list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}
+@media (min-width:620px) and (max-width:999px){.scn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px) and (max-width:1699px){.scn{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.scn li{background:var(--chrome-card);border:1px solid var(--chrome-line);padding:10px 12px;display:grid;gap:4px}
+.scn button{justify-self:start;min-height:40px;padding:0 14px;border:1px solid var(--chrome-ink);background:var(--chrome-ink);color:var(--chrome);font-size:14px;font-weight:600}
+.scn span{font-size:12.5px;line-height:1.4;color:var(--chrome-muted)}
+.status{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px!important}
+.legend{margin:8px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;font-size:12.5px}
+.legend dt{font-family:'Geist Mono',ui-monospace,monospace;font-weight:600}
+.legend dd{margin:0;color:var(--chrome-muted)}
+.ghost{min-height:40px;padding:0 14px;border:1px solid var(--chrome-ink);background:transparent;color:var(--chrome-ink);font-size:14px;font-weight:600}
+.toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;width:min(560px,calc(100vw - 24px))}
+@media (prefers-reduced-motion:no-preference){.flash{animation:flash 1.6s ease-out}@keyframes flash{0%,30%{box-shadow:0 0 0 3px var(--flash,#FF5A1F)}100%{box-shadow:0 0 0 0 transparent}}}
+noscript p{padding:24px}
+</style>
+</head>
+<body>
+<header class="bar">
+<div><h1>Panalo World · Today, working prototype</h1><span class="badge">Prototype with example data for an invented student. Nothing is saved or sent anywhere.</span></div>
+<div class="seg" role="group" aria-label="Preview width" id="widths"><button type="button" data-w="fit" aria-pressed="true">Fit</button><button type="button" data-w="1440" aria-pressed="false">1440</button><button type="button" data-w="834" aria-pressed="false">834</button><button type="button" data-w="390" aria-pressed="false">390</button></div>
+</header>
+<div class="layout">
+<aside class="panel" id="panel" aria-label="Prototype controls"></aside>
+<div class="stage"><div class="frame" id="frame" data-w="fit"><noscript><p>This prototype needs JavaScript.</p></noscript></div></div>
+</div>
+<div id="toast"></div>
+<p id="live" class="sr" aria-live="polite"></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

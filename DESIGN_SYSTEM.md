@@ -1,8 +1,9 @@
 # Design system
 
-Status: **foundations proposed** (Phase 1). Phase 2 presents three creative
-directions on these foundations; the chosen one fills in the values marked
-"Phase 2".
+Status: **foundations accepted** (Phase 1, 4 Dec 2026). Phase 2 presented
+three creative directions on these foundations; their candidate values are in
+`design/phase-2/directions/src/tokens.mjs`. The values marked "Phase 2" are
+filled in from the direction chosen in `DECISIONS.md` D-13.
 
 ## 1. Character
 

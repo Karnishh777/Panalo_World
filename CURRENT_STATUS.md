@@ -1,42 +1,57 @@
 # Current status
 
-**Updated:** Thursday 3 December 2026
-**Phase:** 0 complete · 1 drafted · **waiting for the owner's approval**
+**Updated:** Friday 4 December 2026
+**Phase:** 2 complete · **waiting for the owner to choose a direction (D-13)**
 
 ## Done
 
-- Phase 0 discovery: environment, repositories, tools, plugins, hosted
-  services (read-only), reuse assessment, Bedrock Prep and "125" research —
-  `DISCOVERY.md`.
-- Phase 1 blueprint: `PROJECT.md`, `PRODUCT_SPEC.md`, `ARCHITECTURE.md`,
-  `DATA_MODEL.md`, `INTELLIGENCE.md`, `WORLD_SPEC.md`, `DESIGN_SYSTEM.md`,
-  `IMPLEMENTATION_PLAN.md`, `RISKS.md`, `DECISIONS.md`.
+- Phase 0 discovery (`DISCOVERY.md`).
+- Phase 1 blueprint, approved 4 Dec 2026. D-6 changed (any interest the person
+  chooses) and D-9 deferred for budget (`DECISIONS.md`).
+- Phase 2 creative direction (`design/phase-2/README.md`):
+  - three directions, seven screens each, desktop and phone: 42 boards on a
+    private design canvas;
+  - the World spike: a three.js diorama with three presets, quality tiers and
+    a text version, measured against the budgets;
+  - the Today prototype: the Flat-lay on a deterministic plan-repair engine,
+    with 15 passing tests, including a property test over random event
+    sequences.
 
 ## Not done (deliberately)
 
-- No code, no scaffolding, no dependencies installed.
-- No Supabase project, no Cloudflare resource, no deployment.
+- No production application, scaffolding or monorepo (that is Phase 3).
+- No Supabase project, no Cloudflare resource, no deployment. The three Phase
+  2 pages are private claude.ai artifacts, owner-only.
+- No AI anywhere (D-9 deferred).
 - Nothing in `Karnishh777/panalo` (Panalo Students) was changed.
 
 ## Verified facts (so the next session need not re-check)
 
-- `Panalo_World` had no commits before this session.
+- Prototype code lives under `design/phase-2/`. Each folder has its own
+  `package.json`, and `node_modules/` and `dist/` are ignored by git.
+- Artifacts (all owner-only):
+  - design canvas: slug `3f9e7492-1f16-4335-bded-192cd80c3e56`;
+  - Today prototype: slug `dfbf3ba1-52ca-403b-9fb6-6708f48f1f77`;
+  - World spike: slug `16463ed4-970e-4f47-8294-990d6b229487`.
+- The cloud container has no GPU. World frame times are from SwiftShader and
+  are a floor, not a phone.
 - The Flat-lay concept, the Remix room prototype and the showcase are on
   `panalo` branch `claude/pensive-ptolemy-92ks6n`, under `design/world/`.
-- ECC and Taste are not installed in the cloud environment.
-- Supabase: Free plan, two active projects already.
 
 ## Blockers
 
-The decisions D-1 to D-12 in `DECISIONS.md`. Phase 2 can start once D-1, D-4
-and D-5 are answered; the others can follow.
+- **D-13:** the creative direction. Phase 3 can begin without it, because the
+  tokens are a thin layer, but Phase 5 and Phase 6 need it.
+- **A real-phone check of the World's medium tier** (`WORLD_SPEC.md` §8 point
+  4). It could not be measured without a GPU.
 
 ## Next actions
 
-1. Owner reviews the blueprint and answers the decisions.
-2. Phase 2: three creative directions (desktop + phone) for Home, Today,
-   World, Plan, Practice, Login, Create account; the World spike and the Today
-   prototype.
+1. The owner opens the three pages, chooses a direction (D-13), and if possible
+   opens the World spike on a mid-range Android phone with Tier set to Medium.
+2. Phase 3: technical foundation (`IMPLEMENTATION_PLAN.md`). The plan engine's
+   core moves from the prototype into the `domain` package, with its property
+   tests.
 
 ## Session start checklist
 

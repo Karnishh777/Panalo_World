@@ -1,0 +1,10 @@
+{
+  "dist/world-only.js": {
+    "rawKB": 564.3,
+    "gzipKB": 143.4
+  },
+  "dist/spike.js": {
+    "rawKB": 567.6,
+    "gzipKB": 144.6
+  }
+}
